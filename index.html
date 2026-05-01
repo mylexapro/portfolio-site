@@ -1,0 +1,91 @@
+<!--
+    index.html
+    Personal Portfolio Website
+    Author: Annabelle Webb
+    Description: Homepage introducing my background in IT and healthcare.
+    Notes: This file contains the homepage layout and navigation bar.
+-->
+<!-- Declare the document type as HTML5 -->
+<!DOCTYPE html>
+
+<!-- Open the main HTML tag and set the language to English -->
+<html lang="en">
+
+<head>
+    <!-- Set character encoding so text displays correctly -->
+    <meta charset="UTF-8">
+
+    <!-- Make the layout responsive on phones and tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title that appears in the browser tab -->
+    <title>Annabelle Webb | IT Student & Healthcare Professional</title>
+
+    <!-- Link to the external CSS file for consistent styling -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Link to the external png favicon for the brower tab icon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+
+<!-- All visible content on the page begins inside the body tag -->
+<body>
+<!--
+    HEADER + NAVIGATION BAR
+    This section contains the main navigation links that appear on every page.
+    The "active" class highlights the current page in the menu.
+-->
+    <header>
+        <nav>
+            <ul>
+                <!-- Link to Homepage (current page) -->
+                <li><a href="index.html" class="active">Home</a></li>
+
+                <!-- Link to the About Me page -->
+                <li><a href="about.html">About</a></li>
+
+                <!-- Link to the Projects page -->
+                <li><a href="projects.html">Projects</a></li>
+
+                <!-- Link to the Contact page -->
+                <li><a href="contact.html">Contact</a></li>
+
+                <!-- Link to the Interactive Features page -->
+                <li><a href="interactive.html">Interactive</a></li>
+            </ul>
+        </nav>
+    </header>
+<!--
+    HERO SECTION
+    This section introduces my name and a short professional tagline.
+-->
+    <section class="hero">
+        <h1 class="neon-pulse">Annabelle Webb</h1>
+        <p>Information Technology Student • Healthcare Professional • Future Healthcare IT Analyst</p>
+    </section>
+<!--
+    INTRODUCTION SECTION
+    A brief overview of my background, degree, and career goals.
+-->
+    <section class="intro">
+        <h2 class="neon-pulse">Welcome</h2>
+        <p>
+            I’m currently earning an Associate in Applied Science degree in Information Technology, with a concentration in programming.
+        </p>
+        <p>
+            I have seven years of experience as a Certified Nursing Assistant, with eight years approaching this October. Throughout my career, I worked across multiple skilled nursing facilities in the Buffalo area, including during the COVID‑19 pandemic. My clinical background includes surgical rehabilitation, contagious disease units, traumatic brain injuries, long‑term care, ventilator patients, and dementia/memory care.
+        </p>
+        <p>
+            I’m motivated to move into healthcare IT because I want to improve the systems that frontline staff rely on every day. After years of working directly with patients, I’ve seen how much smoother workflows, better-designed software, and reliable technology can impact both staff and patient outcomes. I want to combine my clinical experience with my technical skills to help create solutions that reduce errors, support caregivers, and make healthcare environments more efficient and user‑friendly.
+        </p>
+    </section>
+<!-- FOOTER SECTION with copyright information -->
+    <footer>
+        <p>© 2026 Annabelle Webb</p>
+        <p id="neon-clock"></p>
+    </footer>
+    <!-- Global JavaScript file for shared site features -->
+    <script src="script.js"></script>
+</body>
+</html>

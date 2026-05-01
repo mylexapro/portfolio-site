@@ -1,0 +1,365 @@
+/*
+    styles.css
+    Dark Modern Tech Theme with Neon Green Accents
+    Author: Annabelle webb
+    Description: This file contains the global styling for the portfolio website.
+*/
+
+/* Reset default browser spacing and ensure consistent box sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fade-in animation for the entire page */
+body {
+    animation: fandIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Set the global page background, text color, and base font */
+body {
+    background-color: #000000;
+    color: #e6e6e6;
+    font-family: "Lucida Console", Consolas, "Courier New", monospace;
+    line-height: 1.6;
+}
+
+/* Smooth transitions for all interactive elements */
+a, button, .project-card, nav a {
+    transition: 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Center the main content on each page and add space around it */
+section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Neon panel effect around each page section */
+section {
+    border: 1px solid #39ff14;
+    background-color: #0a0a0a;
+    box-shadow: 0 0 12px #39ff14;
+    border-radius: 0;
+}
+
+/* Add spacing between stacked sections */
+section + section {
+    margin-top: 40px;
+}
+/*
+    HEADER AND NAVIGATION BAR
+    This section styles the full-width header and the navigation menu.
+*/
+header {
+    background-color: #000000;
+    border-bottom: 1px solid #39ff14;
+    padding: 20px 0;
+}
+
+/* Style the navigation list so links appear horizontally and centered */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+/* Style the navigation links with neon green and a monospace font */
+nav a {
+    color: #39ff14; /* Neon green accent color */
+    text-decoration: none;
+    font-family: Consolas, "Lucida Console", "Courier New", monospace;
+    font-size: 1.1rem;
+    transition: 0.3s ease;
+}
+
+/* Add a glowing effect when hovering over navigation links */
+nav a:hover {
+    text-shadow: 0 0 8px #39ff14;
+}
+
+/* Highlight the link for the current page */
+nav a.active {
+    border-bottom: 2px solid #39ff14;
+    padding-bottom: 4px;
+}
+
+/*
+    HEADINGS
+    This section styles all page headings using neon green and monospace fonts.
+*/
+h1, h2 {
+    color: #39ff14; /* Neon green headings */
+    font-family: Consolas, "Lucida Console", "Courier New", monospace;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+h2 {
+    font-size: 1.6rem;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #39ff14; /* Neon green to match other headings */
+    font-family: "Lucida Console", Consolas, "Courier New", monospace; /* Terminal-style font */
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+/*
+    HERO SECTION
+    This section creates a centered introduction banner at the top of the Home page.
+*/
+.hero {
+    text-align: center;
+    padding: 60px 20px; /* Balanced spacing for a clean layout */
+}
+
+/* Style the main hero title */
+.hero h1 {
+    color: #39ff14;
+    font-family: "Lucida Console", Consolas, "Courier New", monospace;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    display: inline;
+}
+
+/* Blinking cursor effect for typing animation */
+.cursor {
+    display: inline-block;
+    width: 5px;
+    height: 2.8em;
+    background-color: #39ff14;
+    margin-left: 4px;
+    animation: blink 0.8s steps(1) infinite;
+    vertical-align: -4px;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Style the subtitle text */
+.hero p {
+    color: #e6e6e6;
+    font-family: "Lucida Console", Consolas, "Courier New", monospace;
+    font-size: 1.2rem;
+    margin-top: 5px;
+}
+
+/*
+    PARAGRAPHS AND LISTS
+    This section controls spacing and link styling inside the main content.
+*/
+p {
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+/* Add spacing to lists inside content sections */
+ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Style links inside the main content area */
+section a {
+    color: #39ff14;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* Add a subtle glow when hovering over content links */
+section a:hover {
+    text-shadow: 0 0 6px #39ff14;
+}
+
+/*
+    PROJECT CARD EFFECT
+    This section styles each project entry.
+*/
+h3 + p {
+    border: 1px solid #39ff14;
+    background-color: #0a0a0a;
+    padding: 15px;
+    margin-bottom: 25px;
+    transition: 0.3s ease;
+}
+
+h3 + p:hover {
+    box-shadow: 0 0 12px #39ff14
+    transform: translateY(-3px);
+}
+
+/* Subtle neon pulse effect */
+.neon-pulse {
+    animation: pulse 2.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0% { text-shadow: 0 0 6px #39ff14; }
+    50% { text-shadow: 0 0 14px #39ff14; }
+    100% { text-shadow: 0 0 6px #39ff14; }
+}
+
+/*
+    RANDOM QUOTE BOX
+    Styles for the programming quote/joke fetcher on the Interactive page.
+*/
+.quote-box {
+    border: 2px solid #39ff14;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    background-color: #0a0a0a;
+    box-shadow: 0 0 12px #39ff14;
+    max-width: 600px;
+}
+
+#quote-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #39ff14;
+    border: none;
+    color: #000000;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+#quote-btn:hover {
+    background-color: #5aff3d;
+    box-shadow: 0 0 12px #39ff14;
+}
+
+/*
+    INTERACTIVE TERMINAL WINDOW
+    Neon green terminal-style interface for the Interactive page.
+*/
+.terminal-box {
+    border:2px solid #39ff14;
+    background-color: #000000;
+    padding: 20px;
+    margin-top: 30px;
+    box-shadow: 0 0 12px #39ff14;
+    max-width: 700px;
+    min-height: 250px;
+    font-family: "Lucida Console", Consolas, monospace;
+}
+
+#terminal-output {
+    height: 180px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    margin-bottom: 10px;
+    color: #39ff14;
+}
+
+.terminal-input-line {
+    display: flex;
+    align-items: center;
+}
+
+.prompt {
+    color: #39ff14;
+    margin-right: 8px;
+}
+
+#terminal-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #39ff14;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+/*
+    ROCK-PAPER-SCISSORS MINI GAME
+    Neon-styled standalone demo for the Interactive page.
+*/
+.rps-box {
+    border:2px solid #39ff14;
+    background-color: #0a0a0a;
+    padding: 20px;
+    margin-top: 30px;
+    box-shadow: 0 0 12px #39ff14;
+    border-radius: 8px;
+}
+
+/* Layout for the button row */
+#rps-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Neon-styled buttons */
+.rps-btn {
+    padding: 12px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: 2px solid #39ff14;
+    background-color: transparent;
+    color: #39ff14;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+/* Hover glow effect */
+.rps-btn:hover {
+    background-color: #39ff14;
+    color: #000000;
+    box-shadow: 0 0 12px #39ff14;
+}
+
+/* Result text spacing */
+#rps-result p {
+    margin: 6px 0;
+    font-size: 1.1rem;
+}
+
+
+
+/*
+    FOOTER
+    This section styles the full-width footer at the bottom of each page.
+*/
+footer {
+    background-color: #000000;
+    border-top: 1px solid #39ff14;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* Style the footer text using neon green and monospace font */
+footer p {
+    color: #39ff14;
+    font-family: Consolas, "Lucida Console", "Courier New", monospace;
+}

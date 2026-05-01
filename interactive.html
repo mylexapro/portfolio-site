@@ -1,0 +1,162 @@
+<!--
+    File: interactive.html
+    Author: Annabelle Webb
+    Description: Interactive features and advanced demos page for portfolio site.
+    Notes: This page is used to showcase JavaScript-based and other interactive elements.
+-->
+
+<!-- Declare the document type as HTML5 -->
+<!DOCTYPE html>
+
+<!-- Open the main HTML tag and set language to English -->
+<html lang="en">
+<head>
+
+    <!-- Set charachter encoding so text displays correctly -->
+    <meta charset="UTF-8">
+
+    <!-- Make the layout responsive on phones and tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title that appears in the browser tab -->
+    <title>Interactive Features | Annabelle Webb</title>
+
+    <!-- Link to the external CSS file for consistent styling -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Favicon that displays the neon green ">" icon in the browser tab -->
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<!-- All visible content on the page begins inside the body tag -->
+<body>
+
+<!--
+    HEADER + NAVIGATION BAR
+    This section contains the main navigation links that appear on every page.
+    The "active" class highlights the current page in the menu.
+-->
+    <header>
+        <nav>
+            <ul>
+                <!-- Link to homepage -->
+                <li><a href="index.html">Home</a></li>
+
+                <!-- Link to the About Me page -->
+                <li><a href="about.html">About</a></li>
+
+                <!--Link to the Projects page -->
+                <li><a href="projects.html">Projects</a></li>
+
+                <!-- Link to the Contact page -->
+                <li><a href="contact.html">Contact</a></li>
+
+                <!-- Link to the Interactive Features page (current page) -->
+                <li><a href="interactive.html" class="active">Interactive</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<!--
+    HERO SECTION
+    This section introduces the Interactive Features page.
+    The heading text will be typed out using JavaScript.
+-->
+    <section class="hero">
+        <!-- This empty h1 will be filled by the typing animation script -->
+        <h1 id="typing-target"></h1><span class="cursor"></span>
+
+        <!-- Short description of what this page contains -->
+        <p>Experimental interactive features and demos.</p>
+    </section>
+
+<!--
+    INTERACTIVE CONTENT SECTION
+    This section will hold additional JavaScript-based features as they are added.
+    For now, it serves as a placeholder to maintain page structure.
+-->
+    <section class="interactive-content">
+        <h2 class="neon-pulse">Interactive Demos</h2>
+
+        <!-- Random Programming Quote Fetcher -->
+        <div class="quote-box">
+            <p id="quote-text">Click the button to get a random quote.</p>
+            <button id="quote-btn">Get Quote</button>
+        </div>
+
+        <!-- Interactive Terminal Window -->
+        <div class="terminal-box">
+            <div id="terminal-output"></div>
+            <div class="terminal-input-line">
+                <span class="prompt">admin@fedora:~$ </span>
+                <input type="text" id="terminal-input" autocomplete="off" />
+            </div>
+        </div>
+
+        <!-- Rock-Paper-Scissors Mini Games -->
+        <div class="rps-box">
+
+            <!-- Section Heading -->
+            <h2 class="neon-pulse">Rock-Paper-Scissors</h2>
+
+<!--
+    TYPING ANIMATION SCRIPT
+    This script types out the page title inside the hero section.
+    The effect is created by gradually adding one character at a time.
+-->
+    <script>
+        //The text that will be typed out
+        const typingText = "Interactive Features";
+
+        //Reference to the h1 element where the text will appear
+        const typingTarget = document.getElementById("typing-target");
+
+        //Index used to track the current character position
+        let typingIndex = 0;
+
+        //Function that types one character at a time
+        function typeText() {
+            //Check if there are still characters left to type
+            if (typingIndex < typingText.length) {
+
+            //Add the next character to the h1 element
+            typingTarget.textContent += typingText.charAt(typingIndex);
+
+            //Move to the next character
+            typingIndex++;
+
+            //Delay before typing the next character (in milliseconds)
+            setTimeout(typeText, 120);
+            }
+
+            else {
+                //When finished typing, wait briefly before restarting
+                setTimeout(resetTyping, 1500);
+            }
+        }
+
+        //Function that clears the text and restarts the animation
+        function resetTyping() {
+            //Clear the displayed text
+            typingTarget.textContent = "";
+
+            //Reset the index back to the beginning
+            typingIndex = 0;
+
+            //Start typing again
+            typeText();
+        }
+        //Start the typing animation when the page loads
+        typeText();
+    </script>
+
+    <!-- FOOTER SECTION with copyright information -->
+    <footer>
+        <p>© 2026 Annabelle Webb</p>
+        <p id="neon-clock"></p>
+    </footer>
+
+    <!-- Global JavaScript file for shared site features -->
+    <script src="script.js"></script>
+</body>
+</html>
